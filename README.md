@@ -32,3 +32,21 @@
 
 5V ---- LDR ---- A0 ---- 10kΩ ---- GND
 Pin 9 ---- LED ---- 220Ω ---- GND
+
+yaml
+Копиране на код
+
+📍 Снимката на схемата трябва да се качи в  
+`/schematics/circuit.png`
+
+---
+
+## 🚀 Стартиране
+
+1. Качи файла `smart_light.ino` в Arduino IDE.
+2. Избери подходящ порт и качи в Arduino.
+3. Отвори Serial Monitor → 9600 baud.
+4. Закрий с ръка LDR → ще видиш **NIGHT + LED ON**.
+5. Освети го → **DAY + LED OFF**.
+
+---
